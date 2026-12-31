@@ -44,7 +44,6 @@ pub enum CliError {
 impl CliError {
     /// Process exit status. [`ClientError::NotFound`] and every other CLI
     /// failure map to `1`; clap usage errors exit `2` before `run`.
-    #[must_use]
     pub fn exit_code(&self) -> ExitCode {
         ExitCode::from(1)
     }
